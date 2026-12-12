@@ -53,7 +53,7 @@
       <p class="sb-pop-title">say hello 🐇</p>
       <p class="sb-pop-sub">Pick whichever is easiest for you.</p>
       <a class="sb-pop-link" href="${IG_DM}" target="_blank" rel="noopener noreferrer"><span class="sb-pop-ico">${ICON.instagram}</span><span><strong>DM on Instagram</strong><small>@thesoftbunnyxx</small></span></a>
-      <a class="sb-pop-link" href="mailto:${EMAIL}?subject=${encodeURIComponent('Hello from thesoftbunnyxx.com')}"><span class="sb-pop-ico">${ICON.email}</span><span><strong>Send an email</strong><small>${EMAIL}</small></span></a>
+      <a class="sb-pop-link" href="mailto:${EMAIL}?subject=${encodeURIComponent('Hello from thesoftbunnyxx.github.io')}"><span class="sb-pop-ico">${ICON.email}</span><span><strong>Send an email</strong><small>${EMAIL}</small></span></a>
       <button type="button" class="sb-copy">Copy email address</button>
       <p class="sb-copy-status" role="status"></p>
     </div>`;
