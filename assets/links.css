@@ -55,12 +55,19 @@ html:not([lang=en]) .lk-row strong[lang=en] { font:200 1.5rem/1.25 var(--display
 .lk-sky { position:absolute; z-index:-1; top:0; left:50%; width:100vw; height:640px; translate:-50% 0; display:block;
   -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%); mask-image:linear-gradient(180deg,#000 80%,transparent 100%) }
 html.mono .lk-sky { display:none }
+/* The sky is palest along the top, so the bar is written in ink. Links stay full strength: faded ones look switched off. */
+html:not(.mono) .lk-bar .quiet { color:#3f3358 }
+html:not(.mono) .lk-bar .quiet::after { background:rgba(63,51,88,.4) }
+html:not(.mono) .lk-bar .language-control select { color:#3f3358; border-color:rgba(63,51,88,.3); background-color:rgba(255,255,255,.42); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%233f3358' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E") }
+.lk-logo .sbx-wm.b { font-weight:350 }
+.lk-intro .lk-tag { max-width:19.5rem; margin-inline:auto; text-wrap:balance }
+html:not([lang=en]) .lk-tag { font-size:.86rem }
+body.links .kn { background:rgba(255,255,255,.97) }
+.lk-row { --rh-unread-mix:100% }
 .lk-intro { padding-top:54px; min-height:548px }
 .lk-logo { --s:clamp(24px,7.4vw,31px); display:flex }
-html:not(.mono) .lk-bar .quiet,html:not(.mono) .lk-tag,html:not(.mono) .lk-place,html:not(.mono) .lk-proof,html:not(.mono) .lk-proof strong { color:#fff }
-html:not(.mono) .lk-bar .quiet::after { background:rgba(255,255,255,.5) }
+html:not(.mono) .lk-tag,html:not(.mono) .lk-place,html:not(.mono) .lk-proof,html:not(.mono) .lk-proof strong { color:#fff }
 html:not(.mono) .lk-intro :is(.lk-tag,.lk-place,.lk-proof) { text-shadow:0 1px 14px rgba(70,70,160,.45) }
-html:not(.mono) .language-control select { color:#fff; border-color:rgba(255,255,255,.55); background-color:rgba(255,255,255,.14); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ffffff' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E") }
 .language-control select option { color:#3f3358 }
 .lk-tag { margin-top:26px }
 html.mono .lk-logo { color:#1f1f23 }
